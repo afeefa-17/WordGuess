@@ -78,14 +78,6 @@ To develop an interactive word guessing game while applying fundamental
 C programming concepts and strengthening logical thinking and
 problem-solving skills.
 
-## Project Information
-
--   **Institution:** KPR Institute of Engineering and Technology
--   **Department:** Information Technology
--   **Subject:** C Programming
--   **Assignment:** No. 2
--   **Project Title:** Word Guessing Game
-
 ## License
 
 This project is developed for educational purposes.
