@@ -1,8 +1,7 @@
 # Word Guessing Game
 
 A console-based Word Guessing Game developed using the C programming
-language as part of C Programming Assignment No. 2 at KPR Institute of
-Engineering and Technology.
+language 
 
 ## About the Project
 
